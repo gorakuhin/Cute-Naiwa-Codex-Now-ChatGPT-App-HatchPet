@@ -42,12 +42,6 @@ cp pet.json spritesheet.webp ~/.codex/pets/naiwa/
 
 复制完成后，重新打开 Codex，让它重新加载宠物资源。
 
-### 上传到 GitHub
-
-新建一个仓库（例如 `naiwa-hatch-pet`），并按当前目录结构上传全部 4 个文件。请保留 `assets/preview.png` 的相对路径，否则 README 中的预览图无法显示。
-
-不需要上传旧版精灵表、生成提示词、逐帧 PNG、验证缓存或包含本机绝对路径的工作文件。
-
 ### 技术规格
 
 - 图集：1536 × 1872 WebP（RGBA）
